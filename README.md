@@ -22,12 +22,12 @@ hobbies: [Competitive Programming, Chess, Poker, Basketball]
 ---
 <!-- Start of Time Progress Bar -->
 ``` text
-Year  progress { █████████████████████████████▓  } 99.79 %
-Month progress { █████████████████████████████▒  } 97.50 %
-Week  progress { █████████████▓░░░░░░░░░░░░░░░░  } 46.05 %
+Year  progress { ▒░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  } 00.07 %
+Month progress { ▒░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  } 00.77 %
+Week  progress { ██████████████████▒░░░░░░░░░░░  } 60.55 %
 ```
 
-⏰ *Updated at 2026-12-31 05:22:11 AM UTC+0*
+⏰ *Updated at 2027-01-01 05:43:52 AM UTC+0*
 
 <!-- End of Time Progress Bar -->
 # <img src='https://media1.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif?cid=ecf05e47x2g034i9pzwtzzsd3xgg2w9nr94t4tflbbgo3008&rid=giphy.gif' width='25' /> My Github Stats:
